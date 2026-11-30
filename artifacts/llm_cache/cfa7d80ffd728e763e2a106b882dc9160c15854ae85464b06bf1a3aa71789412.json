@@ -1,0 +1,1 @@
+{"id": "chatcmpl-305", "object": "chat.completion", "created": 1796060921, "model": "qwen3:4b-instruct-2507-q4_K_M", "system_fingerprint": "fp_ollama", "choices": [{"index": 0, "message": {"role": "assistant", "content": "Последняя деталь в цепочке замены: P-2054C"}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 250, "completion_tokens": 23, "total_tokens": 273}}
