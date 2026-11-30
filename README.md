@@ -136,7 +136,7 @@ make test ARGS=tests/contract/test_communities_and_search.py
 make index                 # граф, сообщества и сводки по всему корпусу
 make ask MODE=local Q="Какую деталь заказать при ошибке E-17 на AR-210?"
 make eval MODE=local
-make eval MODE=global
+make eval MODE=global # лучше запускать с -j$(nproc), иначе прогон будет длится очень долго
 ```
 
 **4. Агент.** Файлы `tools.py` и `agent.py`.
